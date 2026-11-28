@@ -14,4 +14,3 @@ def test_issue_202806():
     assert weight.item() == 2.0
     assert weight._version == previous_version
     assert grad.item() == 2.0
-    assert grad.item() != 1.0
