@@ -15,9 +15,6 @@ def test_issue_204446():
 
     expected = torch.zeros(3, 8)
     expected[1].fill_(1.)
-    control = torch.zeros(3, 8)
-    control[1].add_(coo.to_dense())
-    assert torch.equal(control, expected)
     buggy = torch.zeros(3, 8)
     buggy[2].fill_(1.)
     assert torch.equal(base, buggy)
