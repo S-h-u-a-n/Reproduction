@@ -14,5 +14,23 @@ def test_issue_204269():
     p = torch.nn.Parameter(torch.zeros(3))
     p.grad = g1.clone()
     used_norm = clip_grad_norm_([p], max_norm=1.0, norm_type=0)
+
+    correct_norm = torch.linalg.vector_norm(g1, ord=0)
+    assert correct_norm.item() == 2.0
     assert used_norm.item() == 1.0, used_norm
-    assert torch.linalg.vector_norm(g1, ord=0).item() == 2.0
+
+    # Complete gradient signature produced by the known wrong norm.
+    buggy_grad = g1 * (
+        1.0 / (g1.new_tensor(1.0) + 1e-6)
+    ).clamp(max=1.0)
+    torch.testing.assert_close(
+        p.grad, buggy_grad, rtol=1e-6, atol=1e-7
+    )
+
+    # Reference under the existing scaling rule with the correct norm.
+    grad_with_correct_norm = g1 * (
+        1.0 / (correct_norm + 1e-6)
+    ).clamp(max=1.0)
+    assert not torch.allclose(
+        p.grad, grad_with_correct_norm, rtol=1e-6, atol=1e-7
+    )
