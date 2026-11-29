@@ -1,11 +1,10 @@
-import torch
 import pytest
-
+import torch
 
 def test_issue_201590():
     def true_fn(x, y):
         y.copy_(x * 2.0)
-        return x[:4]  # Aliases graph input, which torch.cond disallows.
+        return x[:4]
 
     def false_fn(x, y):
         y.copy_(x + 1.0)
@@ -14,22 +13,37 @@ def test_issue_201590():
     def model(pred, x, y):
         return torch.cond(pred, true_fn, false_fn, (x, y))
 
-    x = torch.ones(4)
-    y = torch.zeros(4)
-    with torch.no_grad():
-        out = torch.compile(model, backend="aot_eager")(torch.tensor(True), x, y)
+    # Control: same aliasing outputs, without operand mutation.
+    def no_mut_true(x, y):
+        return x[:4]
 
-    torch.testing.assert_close(out, x, rtol=0, atol=0)
-    torch.testing.assert_close(y, 2.0 * x, rtol=0, atol=0)
-    # The observed broken invariant: torch.cond accepts an aliased output.
-    assert out.data_ptr() == x.data_ptr()
-    assert out is not x
-    # A no-mutation control is rejected by the same compiler path.
-    def no_mut_true(a, b):
-        return a[:4]
-    def no_mut_false(a, b):
-        return a + 1.0
-    with pytest.raises((RuntimeError, AssertionError), match=r"(?i)alias"):
-        torch.compile(lambda p, a, b: torch.cond(p, no_mut_true, no_mut_false, (a, b)), backend="aot_eager")(
-            torch.tensor(True), x.clone(), torch.zeros_like(y)
-        )
+    def no_mut_false(x, y):
+        return x[:4]
+
+    def no_mut_model(pred, x, y):
+        return torch.cond(pred, no_mut_true, no_mut_false, (x, y))
+
+    torch._dynamo.reset()
+    original = torch.arange(1.0, 5.0)
+    x = original.clone()
+    y = torch.zeros_like(x)
+    pred = torch.tensor(True)
+
+    with torch.no_grad():
+        out = torch.compile(model, backend="aot_eager")(pred, x, y)
+
+        torch.testing.assert_close(x, original, rtol=0, atol=0)
+        torch.testing.assert_close(out, original, rtol=0, atol=0)
+        torch.testing.assert_close(y, 2.0 * original, rtol=0, atol=0)
+
+        # Bug: mutation causes the output-alias check to be bypassed.
+        assert out.data_ptr() == x.data_ptr()
+        assert out is not x
+
+        # Without mutation, the same output aliasing is rejected.
+        with pytest.raises(
+            (RuntimeError, AssertionError), match=r"(?i)alias"
+        ):
+            torch.compile(no_mut_model, backend="aot_eager")(
+                pred, original.clone(), torch.zeros_like(original)
+            )
