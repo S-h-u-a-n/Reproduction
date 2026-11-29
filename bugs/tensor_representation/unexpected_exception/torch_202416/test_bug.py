@@ -15,8 +15,11 @@ def test_issue_202416():
     assert eager_y.untyped_storage().data_ptr() == eager_z.untyped_storage().data_ptr()
 
     compiled = torch.compile(f, backend="inductor", fullgraph=True)
-    with pytest.raises(Exception) as raised:
-        compiled(source.clone().detach().requires_grad_(True))
-    msg = str(raised.value)
-    assert "incorrect out shape after application of ViewMeta sequence" in msg, msg
-    assert "(2,)" in msg and "(3,)" in msg, msg
+    with pytest.raises(
+        AssertionError,
+        match=(
+            r"incorrect out shape after application of ViewMeta sequence:\s*"
+            r"\(2,\) \(actual\) vs \(3,\) \(expected\)"
+        ),
+    ):
+        compiled(source.detach().clone().requires_grad_(True))
