@@ -9,7 +9,7 @@
     "batch_reduction",
     "wrong_forward_value"
   ],
-  "bug_type": "silent_wrong_output",
+  "bug_type": "wrong_forward_value",
   "environment": {
     "torch": "2.15.0+cpu",
     "python": "3.14.10",
