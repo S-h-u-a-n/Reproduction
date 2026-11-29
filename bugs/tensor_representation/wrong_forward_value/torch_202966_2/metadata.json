@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "bug_id": "torch_202966_parameter_gradients",
+  "issue_url": "https://github.com/pytorch/pytorch/issues/202966",
+  "target_api": "torch.distributions.kl_divergence / Wishart",
+  "primary_category": "autograd",
+  "tags": [
+    "training_state",
+    "gradient_disconnection",
+    "wrong_gradient"
+  ],
+  "bug_type": "silent_wrong_gradient",
+  "environment": {
+    "torch": "2.15.0+cpu",
+    "python": "3.14.10",
+    "platform": "linux_x86_64",
+    "device": "cpu"
+  },
+  "randomness": false,
+  "expected_behavior": "For unbatched W3(6, diag([1.4, 2.0, 2.5])) versus W3(5, I), KL should match the explicit Wishart formula and remain differentiably connected to p.df and the learnable covariance diagonal. Both reference parameter gradients are finite and nonzero.",
+  "bug_signature": "The unbatched KL matches the analytical value and has requires_grad=True, but torch.autograd.grad with allow_unused=True returns None for both p.df and the learnable covariance diagonal. Analytical gradients are finite and nonzero. The analytical df derivative agrees with central finite differences of the actual unbatched KL using h=1e-4, rtol=1e-6 and atol=1e-7. KL values use float64 with rtol=1e-10 and atol=1e-10. Batched reduction errors are tested separately.",
+  "verification": {
+    "runs": 0,
+    "passes": 0,
+    "review": "pending"
+  }
+}

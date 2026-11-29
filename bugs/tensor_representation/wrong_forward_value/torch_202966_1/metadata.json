@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "bug_id": "torch_202966_batch_reduction",
+  "issue_url": "https://github.com/pytorch/pytorch/issues/202966",
+  "target_api": "torch.distributions.kl_divergence / Wishart",
+  "primary_category": "autograd",
+  "tags": [
+    "tensor_metadata",
+    "batch_reduction",
+    "wrong_forward_value"
+  ],
+  "bug_type": "silent_wrong_output",
+  "environment": {
+    "torch": "2.15.0+cpu",
+    "python": "3.14.10",
+    "platform": "linux_x86_64",
+    "device": "cpu"
+  },
+  "randomness": false,
+  "expected_behavior": "For a batch of W3(df, diag(v)) distributions versus W3(5, I), each KL value should match both the corresponding unbatched call and the explicit Wishart KL formula. This case does not require learnable input parameters.",
+  "bug_signature": "Unbatched calls match the analytical reference, but the batched result matches reference + df_term - df_term.sum() and differs from the reference. The df term is incorrectly reduced across the batch. Fixed diagonal positive-definite matrices and float64 are used; KL comparisons use rtol=1e-10 and atol=1e-10. Parameter-gradient disconnection is tested separately.",
+  "verification": {
+    "runs": 0,
+    "passes": 0,
+    "review": "pending"
+  }
+}
