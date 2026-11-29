@@ -4,6 +4,7 @@ import torch
 def test_issue_201615():
     old_determinism = torch.are_deterministic_algorithms_enabled()
     old_fill = torch.utils.deterministic.fill_uninitialized_memory
+    old_warn_only = torch.is_deterministic_algorithms_warn_only_enabled()
     try:
         torch.use_deterministic_algorithms(True)
         torch.utils.deterministic.fill_uninitialized_memory = True
@@ -34,4 +35,6 @@ def test_issue_201615():
         assert torch.isnan(wrong_states[1]['momentum_buffer']).all().item()
     finally:
         torch.utils.deterministic.fill_uninitialized_memory = old_fill
-        torch.use_deterministic_algorithms(old_determinism)
+        torch.use_deterministic_algorithms(
+            old_determinism, warn_only=old_warn_only
+        )
