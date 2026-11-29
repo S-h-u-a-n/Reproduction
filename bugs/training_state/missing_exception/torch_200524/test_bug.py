@@ -11,6 +11,14 @@ def fn(v):
 
 def test_known_bug_signature():
     v = torch.tensor(1.5,requires_grad=True)
+    expected = torch.full((3,), 1.5)
+
+    # 相同數值、形狀與 dtype，移除梯度追蹤後 eager 應接受。
+    torch.testing.assert_close(
+        fn(v.detach()), expected, rtol=0, atol=0
+    )
+
+    # 帶梯度的 fill tensor 在 eager 下被拒絕。
     with pytest.raises(TypeError):
         fn(v)
     out = torch.compile(fn,backend='eager',fullgraph=True)(v)
