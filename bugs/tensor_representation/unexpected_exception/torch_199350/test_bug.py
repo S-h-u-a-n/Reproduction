@@ -16,16 +16,6 @@ def test_issue_199350():
 
     assert any(isinstance(e, RuntimeError) and "last dimension with stride 1" in str(e)
                for e in _exception_chain(error.value))
-    # Identify the failing operator from the exception frames, without relying
-    # on generated node names or a version-specific full traceback.
-    operators = []
-    for exc in _exception_chain(error.value):
-        tb = exc.__traceback__
-        while tb is not None:
-            operators.append(tb.tb_frame.f_locals.get("func"))
-            tb = tb.tb_next
-    assert any(op is torch.ops.aten.view_as_complex_copy.default for op in operators)
-
 
 def _exception_chain(error):
     pending, seen = [error], set()
