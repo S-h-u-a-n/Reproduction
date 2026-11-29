@@ -4,13 +4,17 @@ import torch.nn as nn
 
 
 def test_issue_201089():
+    class ConstantLinear(nn.Linear):
+        def reset_parameters(self):
+            with torch.no_grad():
+                self.weight.fill_(1.0)
+                if self.bias is not None:
+                    self.bias.fill_(0.5)
+                    
     class Counter(nn.Module):
         def __init__(self):
             super().__init__()
-            self.lin = nn.Linear(4, 4)
-            with torch.no_grad():
-                self.lin.weight.fill_(1.)
-                self.lin.bias.fill_(0.5)
+            self.lin = ConstantLinear(4, 4)
             self.register_buffer("n", torch.zeros(()))
 
         def forward(self, x):
