@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "bug_id": "torch_205682_alias",
+  "issue_url": "https://github.com/pytorch/pytorch/issues/205682",
+  "target_api": "torch.cat / Tensor.split / torch.compile",
+  "primary_category": "storage_aliasing",
+  "tags": [
+    "tensor_layout",
+    "compilation"
+  ],
+  "bug_type": "incorrect_state",
+  "environment": {
+    "torch": "2.15.0+cpu",
+    "python": "3.14.10",
+    "platform": "linux_x86_64",
+    "device": "cpu"
+  },
+  "randomness": false,
+  "expected_behavior": "For two independent int64 inputs concatenated and split at their original boundary, modifying the first split output must leave the original input unchanged. After adding 10 to the output, the output is [[11, 12, 13]] and the input remains [[1, 2, 3]].",
+  "bug_signature": "The compiled first split initially matches its source values. Adding 10 to that output also changes the original input to [[11, 12, 13]], while the eager control leaves its input unchanged. Full int64 tensor comparisons use rtol=0 and atol=0. This case checks only alias behavior; the dtype-promotion manifestation of the same issue is tested separately.",
+  "verification": {
+    "runs": 0,
+    "passes": 0,
+    "review": "pending"
+  }
+}

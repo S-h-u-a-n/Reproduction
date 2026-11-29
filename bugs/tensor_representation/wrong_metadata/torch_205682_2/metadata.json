@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "bug_id": "torch_205682_dtype_promotion",
+  "issue_url": "https://github.com/pytorch/pytorch/issues/205682",
+  "target_api": "torch.cat / Tensor.split / torch.compile",
+  "primary_category": "tensor_metadata",
+  "tags": [
+    "dtype_promotion",
+    "compilation"
+  ],
+  "bug_type": "wrong_metadata",
+  "environment": {
+    "torch": "2.15.0+cpu",
+    "python": "3.14.10",
+    "platform": "linux_x86_64",
+    "device": "cpu"
+  },
+  "randomness": false,
+  "expected_behavior": "Concatenating int32 and float32 inputs promotes the result to float32. Splitting at the original boundary must return two float32 tensors with values [[1.0, 2.0, 3.0]] and [[4.0, 5.0, 6.0]], matching eager.",
+  "bug_signature": "Eager returns two float32 tensors, but Inductor returns an int32 first part and a float32 second part, with element values matching the original inputs. Full tensor comparisons check dtype and use rtol=0 and atol=0. This case directly compiles mixed-dtype inputs without an earlier int64 warm-up and checks only dtype promotion; the alias manifestation of the same issue is tested separately.",
+  "verification": {
+    "runs": 0,
+    "passes": 0,
+    "review": "pending"
+  }
+}
