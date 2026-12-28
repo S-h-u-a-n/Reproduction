@@ -79,6 +79,6 @@ rewrite 嘗試對 bool 做 negation 而拋例外。以下為既有 [metadata.jso
 - 新路徑：`bugs/tensor_representation/unexpected_exception/torch_198669/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`6a2e1307cc83acd34a0cf08be5fc80c8445c6eeb58426ef80bf16b4a7f6babc3`
-- metadata.json SHA-256：`626f22bf4b04b812147591a2d067e1d33a7012e9a3d321cf0b5b279306947e12`
+- metadata.json SHA-256：`26d20347a6ceaebfc86e1af445b7717857528c1cdde164c999aa489470533715`（2026-12-28 升級為 Schema v2；v1 為 `626f22bf4b04b812147591a2d067e1d33a7012e9a3d321cf0b5b279306947e12`）
 - 核對時 Issue body SHA-256：`36306cae40287dcf04c72d6bafbfbc296c1670876ebc36e2a9ca74fcedba7986`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

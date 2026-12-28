@@ -77,6 +77,6 @@ functional scatter、輸入 mutation 與回傳結果。
 - 新路徑：`bugs/tensor_representation/incorrect_state/torch_195451/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`11c1347d2d39b278b250c490f0f0635eba2268f763e0667cef5edbdaff7e2152`
-- metadata.json SHA-256：`594d732ef1c71bd0c3371486820969dda5f400e0e8fe32c5ee2bcc2eef7af320`
+- metadata.json SHA-256：`f1c35eb13e04fd8896d28a686b9f88cafed37aa27efc0f2102e14d798480ea23`（2026-12-28 升級為 Schema v2；v1 為 `594d732ef1c71bd0c3371486820969dda5f400e0e8fe32c5ee2bcc2eef7af320`）
 - 核對時 Issue body SHA-256：`a19a17bffc1139655e4254424a86870d5a5ac1d1a9047ba2f28d5be9da925fbd`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

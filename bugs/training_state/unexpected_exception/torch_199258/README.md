@@ -77,6 +77,6 @@ NetworkXError: node source not in graph。以下為既有 [metadata.json](metada
 - 新路徑：`bugs/training_state/unexpected_exception/torch_199258/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`66cca1e004bdef0db574a3e2b53a803943013e5fb7c7f07da5ee9751565b38ef`
-- metadata.json SHA-256：`ba84d50cc36fc9fd3056eb3d06ea88012c48a75d7a288688b43bf5a2c471766a`
+- metadata.json SHA-256：`9cc2863e5754b5803c8a93555155f1653307212d184c5d806291bdf0f464b44a`（2026-12-28 升級為 Schema v2；v1 為 `ba84d50cc36fc9fd3056eb3d06ea88012c48a75d7a288688b43bf5a2c471766a`）
 - 核對時 Issue body SHA-256：`be668f26f6a166387b118b741e33ad6328daa9ab2da617659d136d2f6f1505ad`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

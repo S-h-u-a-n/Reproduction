@@ -77,6 +77,6 @@ eager 已保存 weight，再透過 compiled detached alias 修改。
 - 新路徑：`bugs/training_state/missing_exception/torch_202806/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`a4e5e3f7c59fd458f39d61377ac7ae0062fce6476057dd383c15848897aab5d4`
-- metadata.json SHA-256：`2bb6d769b92792e6b2cf45fb78b0a68c806645586a3ba6862dc88c0284f3bca6`
+- metadata.json SHA-256：`d928b2926a2344d50381e8767d945ba496a88f5250f5499ff483259337a92a48`（2026-12-28 升級為 Schema v2；v1 為 `2bb6d769b92792e6b2cf45fb78b0a68c806645586a3ba6862dc88c0284f3bca6`）
 - 核對時 Issue body SHA-256：`22cd506171e7761615c998f656713f117cee6b858bd6784adf656ea774e2c885`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

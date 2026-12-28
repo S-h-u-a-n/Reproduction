@@ -77,6 +77,6 @@ min/max 仍為零長、scale/zero-point 仍為一。以下為既有 [metadata.js
 - 新路徑：`bugs/tensor_representation/wrong_metadata/torch_199920/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`c9565ebec120b2609c4a187d5972eb684340d4d81258e06afce8c17387e6581b`
-- metadata.json SHA-256：`e45e114816669c8d7cf648f6035a6390211d4d915489fe4353e737d69bb79fdc`
+- metadata.json SHA-256：`36c590bd7fd223db3b93f5faaa7b4e66a8ebbc82fc3a02dbc8d7187fb3b6c441`（2026-12-28 升級為 Schema v2；v1 為 `e45e114816669c8d7cf648f6035a6390211d4d915489fe4353e737d69bb79fdc`）
 - 核對時 Issue body SHA-256：`b937083d4ba8e1355a4061d302ee268b0689eebe2745c02071f756cafaf64a58`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

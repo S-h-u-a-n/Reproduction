@@ -77,6 +77,6 @@ functionalization 的 unfold inverse 使用 backward scatter 的歸零邏輯，�
 - 新路徑：`bugs/tensor_representation/wrong_forward_value/torch_198102/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`b91fad2d9aabc2ab4d3a98259b3ce6168f13b5fc86a34287bf3750cb69743543`
-- metadata.json SHA-256：`b8602b66598becb4ee8f7d23a743968fc19b225865c379bf02013ee70ec9afca`
+- metadata.json SHA-256：`568b1f4f9a886397488f6fe9c1cf598960b87334400b9a73322992431dd56ef3`（2026-12-28 升級為 Schema v2；v1 為 `b8602b66598becb4ee8f7d23a743968fc19b225865c379bf02013ee70ec9afca`）
 - 核對時 Issue body SHA-256：`941f3f278c10b818270bc92e9ab8cc5f662c7324b45d8b80165183618c8b61a9`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

@@ -75,6 +75,6 @@ cdist(p=1) 的 jacrev 使用 batched cotangents。
 - 新路徑：`bugs/tensor_representation/wrong_gradient/torch_205112/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`0a3a599327f18d60a85ff202016c3d500949097b5b517f62d2d00380a67e5a3b`
-- metadata.json SHA-256：`3c8eac8e1d9680af9f4b2704842502909b654bf31e1cf97d50a4c772a85b4ec8`
+- metadata.json SHA-256：`5c75cf159922cd24e1ce05d83a68e8cf52a30ed1e794b2895162913afaf1cba9`（2026-12-28 升級為 Schema v2；v1 為 `3c8eac8e1d9680af9f4b2704842502909b654bf31e1cf97d50a4c772a85b4ec8`）
 - 核對時 Issue body SHA-256：`0f7c6d3dbc6db222515b53d4d8d917dd07ce4566b90cef6f6acc6ed07e5a876e`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

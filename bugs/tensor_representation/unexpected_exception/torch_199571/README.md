@@ -76,6 +76,6 @@ right solve 的 lazy conjugate bit 沒有在編譯分解中妥善處理。
 - 新路徑：`bugs/tensor_representation/unexpected_exception/torch_199571/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`09d634fd71776bc642a09ac7b5bdcc1c1b6eff673ea936bb5b19d4bdad8793c9`
-- metadata.json SHA-256：`6deb59d0f152955c97ee1abfb27279abb142d4197c2983da994f630692c8cd63`
+- metadata.json SHA-256：`c34680d31a09a0fc04fc96e7516b68301311348a2e6bb101efea0e841f3d794d`（2026-12-28 升級為 Schema v2；v1 為 `6deb59d0f152955c97ee1abfb27279abb142d4197c2983da994f630692c8cd63`）
 - 核對時 Issue body SHA-256：`1c9e51a15852976e0da9f1583ce0672743dece3374ee49d3d12d03cb54378644`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

@@ -78,6 +78,6 @@ Root cause not confirmed。原文指出 optimizer-owned parameter lifetime 與 r
 - 新路徑：`bugs/training_state/incorrect_state/torch_204339/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`6a3cc0eedc48555eac31eaf2fb5b1a8e35db2ab986594c256310c3c3bac7b7ac`
-- metadata.json SHA-256：`efc120fc77acd048f73c33cd30a2eeafbda8e814cd16ace6f05adf9961388bea`
+- metadata.json SHA-256：`6f765fa2bebe7fb0ebdfc246b585d25a53c896c8cb3e108201766869730aad91`（2026-12-28 升級為 Schema v2；v1 為 `efc120fc77acd048f73c33cd30a2eeafbda8e814cd16ace6f05adf9961388bea`）
 - 核對時 Issue body SHA-256：`e079d79577101cbd4390f04acfc5355bc29267c997bb9540493b8b6b6ae9371b`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

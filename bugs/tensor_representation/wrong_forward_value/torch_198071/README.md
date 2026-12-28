@@ -77,6 +77,6 @@ bound 轉成 int8 的 44，127 被截到 44。以下為既有 [metadata.json](me
 - 新路徑：`bugs/tensor_representation/wrong_forward_value/torch_198071/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`782d1e88090c46c41bc1193ecf938ac4f9b19b8b2dee2029e347fb4c28de0569`
-- metadata.json SHA-256：`133c40b119db76ef5fe1d2cc53fcbb027f34336211b19e2489d9a95aeed52a6a`
+- metadata.json SHA-256：`e7c3f73e4cd2efc1c59ed6fdc63c7f428ea8423007a696d50ece15bf378fccc1`（2026-12-28 升級為 Schema v2；v1 為 `133c40b119db76ef5fe1d2cc53fcbb027f34336211b19e2489d9a95aeed52a6a`）
 - 核對時 Issue body SHA-256：`4407dd8a580ef2da7f4443990ab238da868ca3b74f7131c2da1224fe82ad2b7c`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

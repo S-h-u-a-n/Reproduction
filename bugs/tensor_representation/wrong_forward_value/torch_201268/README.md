@@ -77,6 +77,6 @@ values 為 [11,-99]，寫入相鄰 storage 而非第二個 logical element。以
 - 新路徑：`bugs/tensor_representation/wrong_forward_value/torch_201268/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`bb537579764a333886d2621a82c7e3e4286a26e521798603e21bbf84f5964678`
-- metadata.json SHA-256：`44c77d7331d4ce2209bd8e14aa62d10ca0cafbf4fd6c85f81dfdef2407dd2107`
+- metadata.json SHA-256：`8e8589ab5fb11f19efe483445e14375a628ce63869cc2338e7eea154c91bb04d`（2026-12-28 升級為 Schema v2；v1 為 `44c77d7331d4ce2209bd8e14aa62d10ca0cafbf4fd6c85f81dfdef2407dd2107`）
 - 核對時 Issue body SHA-256：`00c2a497bcdb8efd646e9f70f303da9dcdd1dec90d8acd1df6b15917dc508479`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

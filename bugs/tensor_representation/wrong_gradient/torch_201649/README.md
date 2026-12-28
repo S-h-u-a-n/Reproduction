@@ -75,6 +75,6 @@
 - 新路徑：`bugs/tensor_representation/wrong_gradient/torch_201649/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`94f497713630e314cfb9a9ea6a556eee1dab9d535dd3b79c0dc17d3d4f789b01`
-- metadata.json SHA-256：`94e1fb12d10b102bfd1915791140bbd700e0d785db457ce42ee64b4604f3fb08`
+- metadata.json SHA-256：`0f7d85e8d006ad064b2796c4de9d7267509ad403232e5d0ee9e1be545519aeeb`（2026-12-28 升級為 Schema v2；v1 為 `94e1fb12d10b102bfd1915791140bbd700e0d785db457ce42ee64b4604f3fb08`）
 - 核對時 Issue body SHA-256：`17506360c8097b88badf9bb7ab827236427dfb6a493722f2376c1ffb980d0c64`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

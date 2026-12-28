@@ -78,6 +78,6 @@ compiled custom Function 的可微 backward，再求二階導數。
 - 新路徑：`bugs/training_state/wrong_gradient/torch_204825/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`fa664c997567689ffbc7097d38621905026ece077222af598b6ccc4a2944fce4`
-- metadata.json SHA-256：`2422a94cf6428d6ff3abd7f2a34f821be5170b005a7aeeaf6a6cc82cf612b1b5`
+- metadata.json SHA-256：`2032228cb93c793333af04733a9bc223dfd7bb655f98c22bf4c75d113132bd2f`（2026-12-28 升級為 Schema v2；v1 為 `2422a94cf6428d6ff3abd7f2a34f821be5170b005a7aeeaf6a6cc82cf612b1b5`）
 - 核對時 Issue body SHA-256：`76bd83a281c0363d42f237e43250ca9bcbf0a887fc3186957621e9448a833060`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

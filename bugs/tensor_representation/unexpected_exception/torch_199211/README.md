@@ -74,6 +74,6 @@ view-size compatibility RuntimeError。以下為既有 [metadata.json](metadata.
 - 新路徑：`bugs/tensor_representation/unexpected_exception/torch_199211/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`df370a8cebd49a71a9157e5bf3b600b75d70e8b9e603f992a6a3a509a1234896`
-- metadata.json SHA-256：`7ca2aa98130a9edbfcf135835bd281dfa5c9331822c899b9c137b143b311cf12`
+- metadata.json SHA-256：`9e85a9649888ba6836804f57d6c81cf06cf356d58eb2323f351a6fcad7c046c3`（2026-12-28 升級為 Schema v2；v1 為 `7ca2aa98130a9edbfcf135835bd281dfa5c9331822c899b9c137b143b311cf12`）
 - 核對時 Issue body SHA-256：`2cbf9af6f0ff8dad4df1f90fed164cd7ba71ebf36afbe67331d09b5838fb7f67`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

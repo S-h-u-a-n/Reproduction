@@ -21,9 +21,24 @@ source .venv/bin/activate   # 可選；run.sh 本身使用指定的 .venv/bin/py
 | [bugs/](bugs/) | `Cause/Observation/torch_<id>/`，含原測試、metadata 與逐案 README；路徑及內容不得因整理而改動。 |
 | [Mirage_Bug_Catalog.xlsx](Mirage_Bug_Catalog.xlsx) | API、Issue、統計公式與分類定義。 |
 | [run.sh](run.sh) | 全套、單案與格式／案例完整性驗證入口。 |
-| [tools/validate_metadata.py](tools/validate_metadata.py) | 遞迴驗證既有 Schema v1；預設確認 100 個唯一案例各有測試及 metadata。 |
+| [tools/validate_metadata.py](tools/validate_metadata.py) | 遞迴驗證 Schema v2；預設確認 101 個唯一案例各有測試及 metadata。 |
 | [tools/run_isolated_test.sh](tools/run_isolated_test.sh) | 保留的 bubblewrap 隔離診斷工具；不是標準驗收入口，限制見下方。 |
 | [AGENTS.md](AGENTS.md) | Agent 的資料保存與執行規範。 |
+
+## metadata.json 欄位（Schema v2）
+
+| 欄位 | 回答的問題 | 數量 |
+| --- | --- | --- |
+| `schema_version` | 格式版本，固定為 `2` | 唯一 |
+| `bug_id`、`issue_url` | 哪個案例、哪個 Issue；`bug_id` 等於資料夾名稱 | 唯一 |
+| `target_api` | 牽涉哪些 API（只寫完整名稱，不寫觸發條件） | 一個以上 |
+| `primary_category` | 最主要牽涉哪個機制；從 `validate_metadata.py` 的 `CATEGORIES` 選 | 唯一 |
+| `tags` | 還牽涉哪些機制或細節；不重複主因，不放症狀或大類 | 零個以上 |
+| `bug_type` | 錯成什麼樣子（症狀）；等於 Observation 資料夾名稱 | 唯一 |
+| `expected_behavior`、`bug_signature` | 正確行為、實際錯誤特徵 | 唯一 |
+| `verification` | 復現次數 `runs`／`passes` 與人工審核狀態 `review` | 唯一 |
+
+所有案例共用的執行環境記錄在 [bugs/environment.json](bugs/environment.json)。
 
 ## 執行全部或單一案例
 
@@ -60,7 +75,7 @@ done
 
 ## PASS 的意義與限制
 
-測試的設計用途是辨識已知錯誤：PASS 代表既有斷言通過，不代表 PyTorch 正確、根因已獨立確認、每個上游變體都已測過或 Mirage 已接入。metadata 的歷史 10/10 與 review=pending 不等於新的品質認證；Issue 數也不等於獨立根因數。
+測試的設計用途是辨識已知錯誤：PASS 代表既有斷言通過，不代表 PyTorch 正確、根因已獨立確認、每個上游變體都已測過或 Mirage 已接入。metadata 的 runs/passes 已於 2026-12-28 歸零，待重新執行；review=pending 表示尚未人工審核；Issue 數也不等於獨立根因數。
 
 Batch 01 v4 全套驗證：99 passed、1 failed、7 warnings；#203866 在 Gloo 初始化時無法解析本機 loopback 位址。 目前仍有 100 個唯一案例。
 

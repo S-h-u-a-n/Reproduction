@@ -75,6 +75,6 @@ freezing 丟棄 parameter 時建立 ErasedTensor 並無條件 requires_grad_(Tru
 - 新路徑：`bugs/training_state/unexpected_exception/torch_199215/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`6b165bae3f732c1960be6a2cdd82a8e4fe224581351fe1c4a2026a64f2a01aa2`
-- metadata.json SHA-256：`44ee810076d68fc357f7742c7a9238dfdfc3f8c68552f636489d89cf28bdbaf1`
+- metadata.json SHA-256：`0c5ff68aa9971f32fbd8e12370cb3b8e9c19ccc1c7b2b3f88b184a3dcd26bb63`（2026-12-28 升級為 Schema v2；v1 為 `44ee810076d68fc357f7742c7a9238dfdfc3f8c68552f636489d89cf28bdbaf1`）
 - 核對時 Issue body SHA-256：`c0375f10798c3d27654128ab9f52b35ccb8843715fc19e077db05d6d1e0f8b64`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

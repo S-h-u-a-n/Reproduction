@@ -74,6 +74,6 @@ out=A 的支援或明確拒絕政策尚待確認；本例只證明現有靜默�
 - 新路徑：`bugs/tensor_representation/wrong_forward_value/torch_205620/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`74439dc70757ffcdaab9845131ba629573448a6384df5f5a7eb513be90b63f3e`
-- metadata.json SHA-256：`5ef26ea0783ec62b3ce829403f7bf8686e9c92a48ba62e62d1dfb0f3fc919079`
+- metadata.json SHA-256：`4daf7ef8689fe800ea4ae7f323b1d83bd9d22cea011a573fc7fa4f8843ad3fed`（2026-12-28 升級為 Schema v2；v1 為 `5ef26ea0783ec62b3ce829403f7bf8686e9c92a48ba62e62d1dfb0f3fc919079`）
 - 核對時 Issue body SHA-256：`6fdbc4fa69cab549595508c20fab6642f7f731172211937e20e56fcd00781fc4`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

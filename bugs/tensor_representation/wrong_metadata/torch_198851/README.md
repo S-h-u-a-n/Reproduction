@@ -78,6 +78,6 @@ Root cause not confirmed。空維度 tuple 在 reduction shape 語意上不一�
 - 新路徑：`bugs/tensor_representation/wrong_metadata/torch_198851/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`148bb351878fa9dbc8523d39da00ab6b70bc6ae2e78b34102a35797d915f9c2e`
-- metadata.json SHA-256：`df6755fd8aaa28da0415f8f5a51fe43ca019701d46963d781dd009679f5adb3c`
+- metadata.json SHA-256：`7aacaa211b60b9b4842a33d080ceb8eadf9c041752900fca4b9b126f9b244919`（2026-12-28 升級為 Schema v2；v1 為 `df6755fd8aaa28da0415f8f5a51fe43ca019701d46963d781dd009679f5adb3c`）
 - 核對時 Issue body SHA-256：`a1e79cff5779fc6f3856dc73971c720dfe5ed48617d762684827571831509561`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

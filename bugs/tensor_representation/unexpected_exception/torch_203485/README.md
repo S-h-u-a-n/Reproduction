@@ -76,6 +76,6 @@ Invalid strides/sizes RuntimeError。以下為既有 [metadata.json](metadata.js
 - 新路徑：`bugs/tensor_representation/unexpected_exception/torch_203485/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`0c0caa930ab9f7cfbe479aff98f96037a0cb31f4ac5047119a6cce1200c2510f`
-- metadata.json SHA-256：`ab9b89108d9c2eae8537408e19eb9edebc609703821328402f814a14ef57497b`
+- metadata.json SHA-256：`ccb1f6acff18331c64972d9d34bcc765ee1c3efc8decff18444e612689ef371f`（2026-12-28 升級為 Schema v2；v1 為 `ab9b89108d9c2eae8537408e19eb9edebc609703821328402f814a14ef57497b`）
 - 核對時 Issue body SHA-256：`9dd4e8eaa24a258093cbf8094ac036f109d9d9fd8239f4d4495135e140f0b335`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

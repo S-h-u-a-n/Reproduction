@@ -77,6 +77,6 @@ Root cause not confirmed。scalar／空 index 的 tensor rank 表示不一致；
 - 新路徑：`bugs/tensor_representation/wrong_metadata/torch_198868/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`56ac03b2592d9a0304bc8f371f9c24b3192e6368346e108b9de0c44d651d5428`
-- metadata.json SHA-256：`8cd437a068d5bb5f555ceed7d485e37e9579b3a9cb15099b5c90358502feb7d1`
+- metadata.json SHA-256：`ba41f72d8026ad8b0071412ef58aef83c082fdf8534c77ec480b5bba030a8fa8`（2026-12-28 升級為 Schema v2；v1 為 `8cd437a068d5bb5f555ceed7d485e37e9579b3a9cb15099b5c90358502feb7d1`）
 - 核對時 Issue body SHA-256：`566ef99c840012f922d63f037e9e6b57c681e96c8138b4a5c535ec6439a39866`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

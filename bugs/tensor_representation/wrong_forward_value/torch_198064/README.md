@@ -77,6 +77,6 @@ Issue 指出 symbolic size 的 SymInt.__round__ 表示遺失 ndigits，與具體
 - 新路徑：`bugs/tensor_representation/wrong_forward_value/torch_198064/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`e16e7a6341ce94ac0c16d58107970a49ba594814c353c4550132ae2e0f60cb2e`
-- metadata.json SHA-256：`15edc5a9222c74ed11aa9c052956d3d60873d76f7c0fd48388c08eecc3b974e1`
+- metadata.json SHA-256：`ec38f98094b2ff1917a9ab972929235ec78b2f55ac565be3fbbcf55b1780988e`（2026-12-28 升級為 Schema v2；v1 為 `15edc5a9222c74ed11aa9c052956d3d60873d76f7c0fd48388c08eecc3b974e1`）
 - 核對時 Issue body SHA-256：`47fcfbcd777493993323b5b29c597873603d38616b2297258c31f53bc550fe54`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

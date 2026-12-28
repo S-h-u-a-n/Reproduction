@@ -76,6 +76,6 @@ functionalization 拋 copy_／dequantize assertion。以下為既有 [metadata.j
 - 新路徑：`bugs/tensor_representation/unexpected_exception/torch_199214/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`f0e1f394a2bfb5276b5248b8288eeca57f1f52ae27c31213caacbdd60cb54721`
-- metadata.json SHA-256：`a22abddbc2969dea78c6401b112929dbbaba6f6f1e7ec4978eabcf5c402ed9fa`
+- metadata.json SHA-256：`9c3be0400c7f57bffbfe1e031ee40d50ec302a605d6292b08f05a93322672a80`（2026-12-28 升級為 Schema v2；v1 為 `a22abddbc2969dea78c6401b112929dbbaba6f6f1e7ec4978eabcf5c402ed9fa`）
 - 核對時 Issue body SHA-256：`0468f63d12d9b6639af75a63996a5348a5ef676c420e45ee49ec1efb86e41e6e`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

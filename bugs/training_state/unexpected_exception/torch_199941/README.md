@@ -77,6 +77,6 @@ saved-variable inplace-modification RuntimeError。以下為既有 [metadata.jso
 - 新路徑：`bugs/training_state/unexpected_exception/torch_199941/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`a3af2f381cb4b3fd6a77f9e25b90585fde18485246026fef3efe648d8292fa8c`
-- metadata.json SHA-256：`71729862aabb0b9e2a88458da98e53c99c261e6e50039b05cd2e2dc1852d720a`
+- metadata.json SHA-256：`db61340078ffc599ef724dde065f71a8d9c5de5f52d43f012ed0e82460bd3037`（2026-12-28 升級為 Schema v2；v1 為 `71729862aabb0b9e2a88458da98e53c99c261e6e50039b05cd2e2dc1852d720a`）
 - 核對時 Issue body SHA-256：`9442ba7cb3ee50d9dd72a34b5deb610d100437a76372d027a7b280ef8164ce38`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

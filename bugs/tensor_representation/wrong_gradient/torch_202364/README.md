@@ -75,6 +75,6 @@ Root cause not confirmed。原文確認 view metadata mutation 是觸發條件�
 - 新路徑：`bugs/tensor_representation/wrong_gradient/torch_202364/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`f827b4cd2f76e44037c44380c7da52e79e951d00ff6773772fd0721abc94be1e`
-- metadata.json SHA-256：`5305eb7fdabf2cbef805427193416b98ecef57a7b144a626dc5acf6a3b352af4`
+- metadata.json SHA-256：`be13f0206030f0b8d79f876472d051dfc5468ca1e9f073b7514252710f722610`（2026-12-28 升級為 Schema v2；v1 為 `5305eb7fdabf2cbef805427193416b98ecef57a7b144a626dc5acf6a3b352af4`）
 - 核對時 Issue body SHA-256：`738a05abb6705f7feac535e5bcd2c20654bc41e61c0bf79c309a44ac187150d8`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

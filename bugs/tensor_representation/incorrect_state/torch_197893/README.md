@@ -77,6 +77,6 @@ remove_no_ops 把圖輸出替換為 input，改變 alias 契約。
 - 新路徑：`bugs/tensor_representation/incorrect_state/torch_197893/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`71298cd809689c796f6d2667ecf8c81df0592b1585ed02f0f09ce20dd7549fb0`
-- metadata.json SHA-256：`267f78aa94ae97e8c24f31485668cbc1eba772f8409e779bbe1a9135eee91e61`
+- metadata.json SHA-256：`616782925162120e308d4fcd34d484ec5b0f2b3ef5c9ac98cd77996e579dbf0a`（2026-12-28 升級為 Schema v2；v1 為 `267f78aa94ae97e8c24f31485668cbc1eba772f8409e779bbe1a9135eee91e61`）
 - 核對時 Issue body SHA-256：`97b91544ce752f983701d9310676ff84a94337a3b68052cd2c1baa807214ade8`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

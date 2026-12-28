@@ -1,25 +1,21 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "bug_id": "torch_192639",
   "issue_url": "https://github.com/pytorch/pytorch/issues/192639",
-  "target_api": "torch.autograd.forward_ad / dispatch_functionalize",
+  "target_api": [
+    "torch.autograd.forward_ad.unpack_dual",
+    "torch._subclasses.functional_tensor.dispatch_functionalize"
+  ],
   "primary_category": "autograd",
   "tags": [
     "tensor_metadata"
   ],
-  "bug_type": "incorrect_state",
-  "environment": {
-    "torch": "2.15.0+cpu",
-    "python": "3.14.10",
-    "platform": "linux_x86_64",
-    "device": "cpu"
-  },
-  "randomness": false,
+  "bug_type": "wrong_metadata",
   "expected_behavior": "A dual tensor must expose its forward-mode tangent through a functionalization wrapper.",
   "bug_signature": "dispatch_functionalize hides a present forward-mode tangent from unpack_dual.",
   "verification": {
-    "runs": 10,
-    "passes": 10,
+    "runs": 0,
+    "passes": 0,
     "review": "pending"
   }
 }

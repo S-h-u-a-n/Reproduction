@@ -77,6 +77,6 @@
 - 新路徑：`bugs/tensor_representation/wrong_forward_value/torch_204446/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`6e279899660a0c4e9c29fd2b6295715400f605ccb3891d5a321400877fc0d2b4`
-- metadata.json SHA-256：`9e263e2912d6a8bac9d12031331834ed466b5e8c7f8daa2c7d160d33fea2eb2e`
+- metadata.json SHA-256：`4108a6f61de55152ae8d96c87cab69eb0766e7d8d5c4516cd4d299f9219bd5dd`（2026-12-28 升級為 Schema v2；v1 為 `9e263e2912d6a8bac9d12031331834ed466b5e8c7f8daa2c7d160d33fea2eb2e`）
 - 核對時 Issue body SHA-256：`d516c0a37a02e5280add5998a0e6f27aedba9cb0ec99ad3f74d746592f94b714`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

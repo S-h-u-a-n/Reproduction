@@ -76,6 +76,6 @@ CPU kernel 用 singleton 維度 stride 當作相鄰矩陣距離。
 - 新路徑：`bugs/tensor_representation/wrong_forward_value/torch_200599/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`f9d5b788695094f8fe1b843021d844a5f7391abde1b65e8572a488c1aaa65f6b`
-- metadata.json SHA-256：`59e3e6f53c3242beb7b3be0324a4017eb991221b3649ed7f52c7550b5c763264`
+- metadata.json SHA-256：`358fdcdf30064875efe63aca851c4df36dccf1a45fbc3cacf4f6082671f7e6e5`（2026-12-28 升級為 Schema v2；v1 為 `59e3e6f53c3242beb7b3be0324a4017eb991221b3649ed7f52c7550b5c763264`）
 - 核對時 Issue body SHA-256：`024b140dfb81c2ca4c14e455623086adaaa72963cbeb8c565c7bbd0b2cf4bf54`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

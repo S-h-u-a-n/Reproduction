@@ -77,6 +77,6 @@ Inductor 回傳 float64。以下為既有 [metadata.json](metadata.json) 中的�
 - 新路徑：`bugs/tensor_representation/wrong_metadata/torch_198994/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`947f681f522d058988a157eba518eae70e944c03721b6266f3fe82fb8340a871`
-- metadata.json SHA-256：`b7963eb4db4cbcb7ac6a1de8fa496b5516a33c9e22222ed09f4989ce38b8b05e`
+- metadata.json SHA-256：`d801c1582004371d86cb76b01eb8485290cd87bfddf45a54ac65502fc9a9e7de`（2026-12-28 升級為 Schema v2；v1 為 `b7963eb4db4cbcb7ac6a1de8fa496b5516a33c9e22222ed09f4989ce38b8b05e`）
 - 核對時 Issue body SHA-256：`9eca730bd03811895f69d85dcf38dae8647c05572810e295b1f31ded27207886`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

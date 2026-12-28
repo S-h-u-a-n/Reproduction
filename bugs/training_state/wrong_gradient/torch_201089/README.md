@@ -76,6 +76,6 @@ forward 正確但 weight gradient 為 0.3。以下為既有 [metadata.json](meta
 - 新路徑：`bugs/training_state/wrong_gradient/torch_201089/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`c47bcea430aaba2e4f17b01fbbf65b5318ba296ae1fd8fed0b218144bafc1169`
-- metadata.json SHA-256：`90ef8ade94b98048b0edcd182f07e2107de360f64467bbcec5c261a0ca8caaac`
+- metadata.json SHA-256：`d37a39a34a98f87ca38babfc37c5dd1cf0433b950cf218b423b66111b0e02b9e`（2026-12-28 升級為 Schema v2；v1 為 `90ef8ade94b98048b0edcd182f07e2107de360f64467bbcec5c261a0ca8caaac`）
 - 核對時 Issue body SHA-256：`033e90b922f8fe1408407522f46b68c67c55da881e3bdda72efb192beb2b795b`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

@@ -77,6 +77,6 @@ ceil_mode=True，最後 pooling window 只有兩個有效元素。
 - 新路徑：`bugs/training_state/wrong_gradient/torch_198119/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`86a230a09b8bfc6a58e48933d4da6857fc7ce0a320c3a1ad279d2f7e192fee8c`
-- metadata.json SHA-256：`da3e6fc2cb6b7d6998b4131a1ae9b344a26d9928c576b39f3091d1ebacceb966`
+- metadata.json SHA-256：`b0375a7aed1ac4492c7275e643ce12d3454d27873e6b8741528c7cd4746db255`（2026-12-28 升級為 Schema v2；v1 為 `da3e6fc2cb6b7d6998b4131a1ae9b344a26d9928c576b39f3091d1ebacceb966`）
 - 核對時 Issue body SHA-256：`0fef930b2320f6d0d5022f469d5a58a87495a448fe284e62703e1db2f4feb3f1`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

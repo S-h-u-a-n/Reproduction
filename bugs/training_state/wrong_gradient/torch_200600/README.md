@@ -77,6 +77,6 @@ backward 因 GradMode 關閉改讀沒有 fw tangent 的 saved LU，破壞混合 
 - 新路徑：`bugs/training_state/wrong_gradient/torch_200600/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`38ddb582800f23035c58b8327147a74c791f8884bf4e3698a536c959d029fee6`
-- metadata.json SHA-256：`e5cb6dd5fc23c8a764297bf79b247dc2e297969e54805437af49633a9b44b976`
+- metadata.json SHA-256：`29ac44a1d747e61fe98e6d4d0f02c158a6552505185d2267e3b019d7999a22c8`（2026-12-28 升級為 Schema v2；v1 為 `e5cb6dd5fc23c8a764297bf79b247dc2e297969e54805437af49633a9b44b976`）
 - 核對時 Issue body SHA-256：`b8877240a6bd53c5c296a5330ffb89e4bd6ba88e5b9447bc8a911bb8f46afbe0`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。
