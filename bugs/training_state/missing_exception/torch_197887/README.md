@@ -77,6 +77,6 @@ forward 保存 input view 後，原地修改 input 再 backward。
 - 新路徑：`bugs/training_state/missing_exception/torch_197887/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`7f30c4064c03243b2501f47964c8a5f222e4d8aa37bde4456894ac067c3bb3cd`
-- metadata.json SHA-256：`b33611bac707ab65bcb1dc6b9d4653f93d51c23818dbb97d0b8ef331b8607b8a`
+- metadata.json SHA-256：`0674affd3eccf6cbe3d22b355166b54e9101496568885481dc2b854453ae0371`（2026-12-28 升級為 Schema v2；v1 為 `b33611bac707ab65bcb1dc6b9d4653f93d51c23818dbb97d0b8ef331b8607b8a`）
 - 核對時 Issue body SHA-256：`feb2283aae0aa5cda3d4b40aacef2fce790a770fdb98c8d4424cfa7bbaa2aff1`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

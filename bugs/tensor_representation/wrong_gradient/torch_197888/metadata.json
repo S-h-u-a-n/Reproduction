@@ -1,8 +1,11 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "bug_id": "torch_197888",
   "issue_url": "https://github.com/pytorch/pytorch/issues/197888",
-  "target_api": "aten.adaptive_max_pool3d_backward / F.adaptive_max_pool3d",
+  "target_api": [
+    "torch.ops.aten.adaptive_max_pool3d_backward",
+    "torch.nn.functional.adaptive_max_pool3d"
+  ],
   "primary_category": "tensor_layout",
   "tags": [
     "stride",
@@ -10,19 +13,12 @@
     "channels_last_3d",
     "autograd"
   ],
-  "bug_type": "silent_wrong_gradient",
-  "environment": {
-    "torch": "2.15.0+cpu",
-    "python": "3.14.10",
-    "platform": "linux_x86_64",
-    "device": "cpu"
-  },
-  "randomness": false,
+  "bug_type": "wrong_gradient",
   "expected_behavior": "Backward must use logical indices and return the same gradient for contiguous or channels_last_3d indices.",
   "bug_signature": "CPU adaptive_max_pool3d_backward reads noncontiguous indices in raw storage order, producing the exact incorrectly scattered gradient; contiguous indices agree with an independent logical scatter oracle.",
   "verification": {
-    "runs": 10,
-    "passes": 10,
+    "runs": 0,
+    "passes": 0,
     "review": "pending"
   }
 }

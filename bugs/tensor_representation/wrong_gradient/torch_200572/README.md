@@ -78,6 +78,6 @@ custom backward 被跳過。以下為既有 [metadata.json](metadata.json) 中�
 - 新路徑：`bugs/tensor_representation/wrong_gradient/torch_200572/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`7317254a0b2c9300c7639a29094ba6c1ae738b5e8fbd20c1aed2aee989fc1a75`
-- metadata.json SHA-256：`24f46e6ad6430293adca05b847823c68b9acfe5216f6a205b40278d36f27e384`
+- metadata.json SHA-256：`70e080acd46beab5c62b27800ac4e8066aceb3ce7044af598ba6cab2aa8e55b5`（2026-12-28 升級為 Schema v2；v1 為 `24f46e6ad6430293adca05b847823c68b9acfe5216f6a205b40278d36f27e384`）
 - 核對時 Issue body SHA-256：`065386c6c10d069c6a20b2ca907d2468db47806654d7b9dfcd2b64d51daa81b3`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

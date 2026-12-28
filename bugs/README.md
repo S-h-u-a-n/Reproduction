@@ -1,6 +1,6 @@
 # Mirage PyTorch Bug 分類目錄
 
-本目錄收錄目前實際存在的 **100 個唯一 Issue**。分類依本地 reproducer 與已讀取的 GitHub Issue 內文／可見討論，沒有修改任何原始測試或 metadata。
+本目錄收錄目前實際存在的 **100 個唯一 Issue**。分類依本地 reproducer 與已讀取的 GitHub Issue 內文／可見討論，沒有修改任何原始測試；metadata 已於 2026-12-28 統一為 Schema v2，欄位說明見[根目錄 README](../README.md)。
 
 [Excel Catalog](../Mirage_Bug_Catalog.xlsx) 是 API／Issue 可篩選索引；本目錄提供分類、來源、驗證與還原資訊。PASS 代表既有錯誤簽名仍被觀察到，不代表 PyTorch 正確，也不代表 Mirage 已接入。
 
@@ -18,7 +18,7 @@
 - **未知根因**：沒有完整上游根因說明時標示 Root cause not confirmed；可依必要觸發條件暫分，但保留 medium confidence 與 Review Needed。
 - **confidence**：high／medium 只描述分類依據強度，並非 PyTorch 根因已獨立認證、testcase 品質通過或 Mirage 已接入。
 - **Issue 與根因**：Issue 數、唯一 API 數及 Issue/API 配對數分開；跨 Issue 共根因與單 Issue 多根因保留，不自動合併或拆分。
-- **歷史驗證**：metadata 中既有 runs/passes/review 原樣保存；安裝結果記錄替換案的獨立執行，本次目錄同步另執行一次全套驗證。
+- **歷史驗證**：metadata 的 runs/passes 已於 2026-12-28 歸零，待重新執行，舊值見 Git 歷史；安裝結果記錄替換案的獨立執行，本次目錄同步另執行一次全套驗證。
 - **PASS 的意義**：pytest PASS 代表原斷言仍觀察到已知錯誤簽名；不是 PyTorch 正確，也不是 Mirage 接入完成。
 
 ## 資料夾摘要與 Issue 數量
@@ -225,7 +225,7 @@ PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -m pytest -q -p no:cacheprovider --im
 ## 執行工具與文件
 
 - [run.sh](../run.sh) 從 repository 根目錄執行，動態尋找現有案例；預設與 `all` 執行全套，`one ISSUE_ID` 執行單案，並保留 `--import-mode=importlib`。
-- [tools/validate_metadata.py](../tools/validate_metadata.py) 預設遞迴掃描 metadata，確認 100 個唯一案例各有測試與 metadata，再驗證 Schema v1；可透過 `./run.sh verify` 執行。原 metadata 分類不改寫，新的 Cause／Observation 以 Excel 與本目錄為準。
+- [tools/validate_metadata.py](../tools/validate_metadata.py) 預設遞迴掃描 metadata，確認 101 個唯一案例各有測試與 metadata，再驗證 Schema v2；可透過 `./run.sh verify` 執行。`bug_type` 必須等於 Observation 資料夾名稱。
 - [tools/run_isolated_test.sh](../tools/run_isolated_test.sh) 保留作為選用的 bubblewrap 隔離診斷工具；其掛載路徑、匯入環境與 timeout 不同，不能代替標準驗收入口。
 - [根目錄 README](../README.md) 統一說明環境、執行方式與限制。歷史審核報告與批次產物已移除，可從 Git 歷史查閱；不建立可能造成重複收集的舊路徑 symlink。
 
@@ -244,7 +244,7 @@ PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -m pytest -q -p no:cacheprovider --im
 - #197092、#198851、#198868、#202364、#202726、#204181、#204339 缺完整根因確認；分類依已知觸發機制，標為 medium。
 - #198155 dtype 擴充、#203852 alpha 驗證、#205616／#205620 out-alias 支援或明確拒絕，需要區分本機差異與上游契約決策。
 - #199350 有 build-specific 內部 traceback identity 檢查。
-- 全部 metadata 目前仍是 review=pending 並記錄既有 10/10；沒有將這些欄位視為本次獨立品質認證。
+- 全部 metadata 目前為 review=pending、runs=0、passes=0，待重新執行與人工審核。
 
 ## 保存與完整性
 

@@ -76,6 +76,6 @@ CPU fused=True，parameter 與 transposed gradient 的 stride 不同。
 - 新路徑：`bugs/tensor_representation/wrong_optimizer_update/torch_205497/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`77768d78126082fbda15bfa34dde0542cc894b921372dd64d0aa3af3c08a928d`
-- metadata.json SHA-256：`759af2346a0a57c3be307d3b6a539b3d7de8558ab826e5d309409570ae80c530`
+- metadata.json SHA-256：`82f2043fd52689dac82042c810cb0ace8451e3fc0cead38581152abbe779753e`（2026-12-28 升級為 Schema v2；v1 為 `759af2346a0a57c3be307d3b6a539b3d7de8558ab826e5d309409570ae80c530`）
 - 核對時 Issue body SHA-256：`92928452b236c4c1c2cfe111ed7cb9166aea2bbfb1c52011a3f4d870b035b029`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

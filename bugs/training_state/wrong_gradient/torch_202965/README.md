@@ -75,6 +75,6 @@ loss 正確但整列梯度 NaN。以下為既有 [metadata.json](metadata.json) 
 - 新路徑：`bugs/training_state/wrong_gradient/torch_202965/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`aa811806945be34d65acb0516b01e938116405c0914df645c6a90fba659e2738`
-- metadata.json SHA-256：`501685ad75ae3181f8607d33d8aab96ea2272d944ed8914cc486c702893b32c0`
+- metadata.json SHA-256：`bdd5134fa3a65e862b9e98c8f64affa38b672a193d8fd3b812705ef9f615e38a`（2026-12-28 升級為 Schema v2；v1 為 `501685ad75ae3181f8607d33d8aab96ea2272d944ed8914cc486c702893b32c0`）
 - 核對時 Issue body SHA-256：`a1eb41ec8e717ac32b704a1a2bba0b1fe6dca3f7848d378643fc19f46e9337e7`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

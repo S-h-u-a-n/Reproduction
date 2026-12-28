@@ -77,6 +77,6 @@
 - 新路徑：`bugs/training_state/wrong_gradient/torch_201970/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`1cdb4951b071790577abcf6b6f6342eeec8060d819681aaee6d3437ba5675967`
-- metadata.json SHA-256：`9074445045a226356a38294d38d3e2c07df68d72bd5007be2f09b2e156ef29a9`
+- metadata.json SHA-256：`00e53b21aa673c135c1fc6ac66cbd871002724aea6b48265a899e6a3b3b399ef`（2026-12-28 升級為 Schema v2；v1 為 `9074445045a226356a38294d38d3e2c07df68d72bd5007be2f09b2e156ef29a9`）
 - 核對時 Issue body SHA-256：`f0f97f080e0bd3506e32c72011d34b6e47139d50ecb4f65d3adc47bbaf30f50b`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

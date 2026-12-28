@@ -77,6 +77,6 @@ complex128 pinv 經 pass-through TorchDispatchMode。
 - 新路徑：`bugs/tensor_representation/wrong_forward_value/torch_198118/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`dc960dfbf34a615e04f371008d7d16cb1692eb2fd2f6ed470c265ad90e387728`
-- metadata.json SHA-256：`d9433b3e2be35f4756d88b284bba004dd031b270801a05c8f22fb10c375cac2d`
+- metadata.json SHA-256：`813cdda73542c73b5de74fdada2a096acd7e29cac5667f3c81ed9c67f606663b`（2026-12-28 升級為 Schema v2；v1 為 `d9433b3e2be35f4756d88b284bba004dd031b270801a05c8f22fb10c375cac2d`）
 - 核對時 Issue body SHA-256：`27283e51ab23eda94634c1e34257fe052717fce344dc6f4a4796679aa4a81649`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

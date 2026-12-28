@@ -77,6 +77,6 @@ Dynamo 將 full 重寫為 empty().fill_()，意外建立本不應存在的 autog
 - 新路徑：`bugs/training_state/missing_exception/torch_200524/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`a78da793cb709dbd56c13b49e0cab90d4adf1230a6d383763c0a67f20e0b2f0f`
-- metadata.json SHA-256：`5f317ce7def28d0a4c5a48c5fb42a912ad7e69f1d91c9ce615bad8e83415f604`
+- metadata.json SHA-256：`31b157cf30c5981a277ebb2f40ebd4c38715a21a6d50a95fb140fdef8ba7d431`（2026-12-28 升級為 Schema v2；v1 為 `5f317ce7def28d0a4c5a48c5fb42a912ad7e69f1d91c9ce615bad8e83415f604`）
 - 核對時 Issue body SHA-256：`ad1ef13360b1ab04efb7c3eef28f6db328d631ee821f5a78ea2739bfc6a74b04`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

@@ -1,4 +1,4 @@
-"""Validate Schema v1 format without importing or running benchmark tests."""
+"""Validate Schema v2 format without importing or running benchmark tests."""
 
 import json
 from pathlib import Path
@@ -10,18 +10,24 @@ CATEGORIES = {
     "autograd", "checkpointing", "graph_lifecycle", "optimizer_state",
     "compilation", "other",
 }
+BUG_TYPES = {
+    "wrong_gradient", "wrong_forward_value", "wrong_optimizer_update",
+    "incorrect_state", "wrong_metadata", "unexpected_exception",
+    "missing_exception", "process_crash", "memory_corruption", "other",
+}
+CAUSES = {"tensor_representation", "training_state", "needs_review"}
 FIELDS = {
     "schema_version", "bug_id", "issue_url", "target_api", "primary_category",
-    "tags", "bug_type", "environment", "randomness", "expected_behavior",
-    "bug_signature", "verification",
+    "tags", "bug_type", "expected_behavior", "bug_signature", "verification",
 }
+EXPECTED_CASES = 101
 
 
 def nonempty(value):
     return isinstance(value, str) and bool(value.strip())
 
 
-def validate(data, directory_name):
+def validate(data, directory_name, observation):
     errors = []
 
     def check(condition, message):
@@ -30,20 +36,27 @@ def validate(data, directory_name):
 
     if not isinstance(data, dict):
         return ["metadata must be an object"]
-    check(set(data) == FIELDS, "fields must match Schema v1 exactly")
-    check(type(data.get("schema_version")) is int and data["schema_version"] == 1,
-          "schema_version must be integer 1")
-    for key in ("bug_id", "issue_url", "target_api", "primary_category",
+    check(set(data) == FIELDS, "fields must match Schema v2 exactly")
+    check(type(data.get("schema_version")) is int and data["schema_version"] == 2,
+          "schema_version must be integer 2")
+    for key in ("bug_id", "issue_url", "primary_category",
                 "bug_type", "expected_behavior", "bug_signature"):
         check(nonempty(data.get(key)), f"{key} must be a nonempty string")
     bug_id = data.get("bug_id")
-    if isinstance(bug_id, str) and re.fullmatch(r"torch_[0-9]+", bug_id):
+    match = re.fullmatch(r"torch_([0-9]+)(_[0-9]+)?", bug_id) if isinstance(bug_id, str) else None
+    if match:
         check(bug_id == directory_name, "bug_id must match directory")
         check(data.get("issue_url") ==
-              f"https://github.com/pytorch/pytorch/issues/{bug_id[6:]}",
+              f"https://github.com/pytorch/pytorch/issues/{match[1]}",
               "issue_url must match bug_id")
     else:
-        errors.append("bug_id must match torch_<issue_id>")
+        errors.append("bug_id must match torch_<issue_id> or torch_<issue_id>_<n>")
+    apis = data.get("target_api")
+    check(isinstance(apis, list) and bool(apis) and len(apis) == len(set(map(str, apis)))
+          and all(isinstance(a, str) and re.fullmatch(r"[A-Za-z_]\w*(\.\w+)+", a) for a in apis),
+          "target_api must be a nonempty array of unique dotted API names")
+    check(data.get("bug_type") in BUG_TYPES and data["bug_type"] == observation,
+          "bug_type must be allowed and match the observation directory")
     category = data.get("primary_category")
     check(isinstance(category, str) and category in CATEGORIES,
           "primary_category is not allowed")
@@ -52,17 +65,11 @@ def validate(data, directory_name):
     check(valid_tags, "tags must be an array of nonempty strings")
     if valid_tags:
         check(len(tags) == len(set(tags)), "tags must be unique")
-    check(data.get("randomness") is False, "randomness must be false")
-    env = data.get("environment")
-    if isinstance(env, dict):
-        check(set(env) == {"torch", "python", "platform", "device"},
-              "environment fields must be torch, python, platform, device")
-        for key in ("torch", "platform", "device"):
-            check(nonempty(env.get(key)), f"environment.{key} must be a string")
-        check(env.get("python") is None or nonempty(env.get("python")),
-              "environment.python must be a string or null (unknown)")
-    else:
-        errors.append("environment must be an object")
+        check(all(re.fullmatch(r"[a-z0-9]+(_[a-z0-9]+)*", t) for t in tags),
+              "tags must be lowercase snake_case")
+        check(category not in tags, "tags must not repeat primary_category")
+        check(not set(tags) & (BUG_TYPES | CAUSES),
+              "tags must not contain a bug_type or top-level cause")
     verification = data.get("verification")
     if isinstance(verification, dict):
         check(set(verification) == {"runs", "passes", "review"},
@@ -103,9 +110,9 @@ def main():
         case_dirs = set(cases)
         test_dirs = {p.parent for p in (root / "bugs").rglob("test_bug.py")}
         metadata_dirs = {p.parent for p in paths}
-        if (len(cases) != 100 or len({p.name for p in cases}) != 100
+        if (len(cases) != EXPECTED_CASES or len({p.name for p in cases}) != EXPECTED_CASES
                 or case_dirs != test_dirs or case_dirs != metadata_dirs):
-            print("FAIL: expected 100 unique cases, each with test_bug.py and metadata.json",
+            print(f"FAIL: expected {EXPECTED_CASES} unique cases, each with test_bug.py and metadata.json",
                   file=sys.stderr)
             failed = True
     for path in paths:
@@ -113,7 +120,7 @@ def main():
             data = json.loads(path.read_text(encoding="utf-8"),
                               object_pairs_hook=unique_object,
                               parse_constant=reject_constant)
-            errors = validate(data, path.parent.name)
+            errors = validate(data, path.parent.name, path.resolve().parent.parent.name)
         except (OSError, ValueError) as exc:
             errors = [str(exc)]
         failed |= bool(errors)

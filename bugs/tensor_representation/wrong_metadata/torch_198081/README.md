@@ -77,6 +77,6 @@ reduction 把輸入轉 bool 後沒有回復 uint8 輸出表示。
 - 新路徑：`bugs/tensor_representation/wrong_metadata/torch_198081/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`e1ae877bfe150f6e966c5b480a393889003185a89870f009e516f93536f84d0b`
-- metadata.json SHA-256：`5619ccc6947c9e1a1b18411e1475bb570e6288d627457c47a603d0786d4dcc62`
+- metadata.json SHA-256：`b8ab24f7289da2e83c6175c842a17bf40f7dfae785e47ea7ee2b55de261c0002`（2026-12-28 升級為 Schema v2；v1 為 `5619ccc6947c9e1a1b18411e1475bb570e6288d627457c47a603d0786d4dcc62`）
 - 核對時 Issue body SHA-256：`1c9bc380fec34f0021aa35f00413d91770d7e118374253cbcdae6518cc6c727c`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

@@ -78,6 +78,6 @@ fallback 拋 last dimension stride 1 RuntimeError。以下為既有 [metadata.js
 - 新路徑：`bugs/tensor_representation/unexpected_exception/torch_199350/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`4682cb2038dcbd74cf8e6ab03a4111342fb408f4e53d9259764e626863d92a84`
-- metadata.json SHA-256：`34364b9734134ff92016c4f91e5e6e3e105e517f433f6a9ea422b863a4571187`
+- metadata.json SHA-256：`92556b88902ba0f7a4c3b14c53bfa93268c8144313b5a5ffaf77d7c55bf9aad0`（2026-12-28 升級為 Schema v2；v1 為 `34364b9734134ff92016c4f91e5e6e3e105e517f433f6a9ea422b863a4571187`）
 - 核對時 Issue body SHA-256：`edf03359cd6cef8b6c686fa8d79e3b7eed5101425120bf666a1d584444bdc91c`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

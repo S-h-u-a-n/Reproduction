@@ -77,6 +77,6 @@ float16 x=1000 的 backward。
 - 新路徑：`bugs/training_state/wrong_gradient/torch_201947/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`3cebe7368b81b8fa0b76579d8b52bf28fe729bae95603aa8c8d190b248f29780`
-- metadata.json SHA-256：`e324755e0a0898ea3bd169c894a18d8f84f66c4bbeeed778c8697700e9e4b5f0`
+- metadata.json SHA-256：`3c974bb98bb322f4eb61efecb6f7a7d38a63573d004ea37d7216524c8cdefc70`（2026-12-28 升級為 Schema v2；v1 為 `e324755e0a0898ea3bd169c894a18d8f84f66c4bbeeed778c8697700e9e4b5f0`）
 - 核對時 Issue body SHA-256：`17997cbceb681f86e32eecfeae5c371f33da80ed821318bf314525722127c7cc`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

@@ -76,6 +76,6 @@ Root cause not confirmed。上游懷疑 wrapped diagonal 索引使用 contiguous
 - 新路徑：`bugs/tensor_representation/wrong_forward_value/torch_204181/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`8ea21ef7e668fddb7452aedc622c9701ad853896fb53b07572d04e380bc6cc18`
-- metadata.json SHA-256：`ebb2b05a67aed333aa0798e9c11cff06f34b550bf8df7a3639b35683897b1a68`
+- metadata.json SHA-256：`9e5b9af76bf9078182ea1cdfc7579e235d074bc7296c4f439ebf75555779e883`（2026-12-28 升級為 Schema v2；v1 為 `ebb2b05a67aed333aa0798e9c11cff06f34b550bf8df7a3639b35683897b1a68`）
 - 核對時 Issue body SHA-256：`8c821792c2e0379d365f7a0b3b1b7e153e1cbe22ec3c6a97c6f707670e3b062c`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

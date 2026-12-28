@@ -75,6 +75,6 @@
 - 新路徑：`bugs/training_state/missing_exception/torch_205134/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`79014fd7a6fd55d63aa9fea8a6b08b2857485537df74e3033a333943f8f9d0a9`
-- metadata.json SHA-256：`b596b853ee8c8f20ec5ac0816a1080cf61767f181b63a0aaca9bbbf6f86200f6`
+- metadata.json SHA-256：`d25523a08544933dcc5231a0194f196090aec57a16e533f47ac1d59ebaaad2c2`（2026-12-28 升級為 Schema v2；v1 為 `b596b853ee8c8f20ec5ac0816a1080cf61767f181b63a0aaca9bbbf6f86200f6`）
 - 核對時 Issue body SHA-256：`04112af5f2647533b2cde58a7e9008a54f147d510d8f13e9be503953d85211da`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

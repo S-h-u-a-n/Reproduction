@@ -76,6 +76,6 @@ alpha 靜默截為 2 或 0。以下為既有 [metadata.json](metadata.json) 中�
 - 新路徑：`bugs/tensor_representation/missing_exception/torch_203852/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`467389689cf49e095338b1738fd53b193564f7cbefec027a781393eb3118150d`
-- metadata.json SHA-256：`93c1dddb9a05b4897a4589e9e5bb338bba9a38d0b813a4274368d4de85ac73de`
+- metadata.json SHA-256：`725a3269f5140ff4aad329010758fb06b245bc06fd1e3064c8d2097d8da57abb`（2026-12-28 升級為 Schema v2；v1 為 `93c1dddb9a05b4897a4589e9e5bb338bba9a38d0b813a4274368d4de85ac73de`）
 - 核對時 Issue body SHA-256：`7c0f7c865c5833b4d2f2feac25efa5a0f17e760b1e54bd294c924ff034459e5a`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

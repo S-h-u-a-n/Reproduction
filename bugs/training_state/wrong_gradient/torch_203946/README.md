@@ -74,6 +74,6 @@ norm(x1)<eps<norm(x2)，float64 固定向量。
 - 新路徑：`bugs/training_state/wrong_gradient/torch_203946/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`e0fdc0328cc4a44371ef5f4e9a0a06c953d655d446941a3820753fdebacb5190`
-- metadata.json SHA-256：`f4d2fcd63cdd4342d2ce2e513e619659853c7915668b4331b598fec4c3c4b5e4`
+- metadata.json SHA-256：`c34a120de84e6b3730635a9746b3bc09eda932cf60b604bf801729d28350d5ba`（2026-12-28 升級為 Schema v2；v1 為 `f4d2fcd63cdd4342d2ce2e513e619659853c7915668b4331b598fec4c3c4b5e4`）
 - 核對時 Issue body SHA-256：`546ed6e1771800acd1d93611fa3bec250614f0d81b70fda15b0ede68ef091073`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

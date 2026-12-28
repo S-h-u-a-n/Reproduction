@@ -78,6 +78,6 @@ Root cause not confirmed。上游懷疑 real 的 identity alias 與 subclass sou
 - 新路徑：`bugs/tensor_representation/unexpected_exception/torch_202726/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`dfc00fee2d991085bb9a379646a604f54c587467f89ec5820ed9f4ce4ff7bc13`
-- metadata.json SHA-256：`a3867c7f23de4b6f5c933798687873adb880eaa6fb4382c8fbd1683fa072aea0`
+- metadata.json SHA-256：`690cb2629e7781ee13b4a210a3a5789c98fba07d175a88e1250ddf1ebd07482f`（2026-12-28 升級為 Schema v2；v1 為 `a3867c7f23de4b6f5c933798687873adb880eaa6fb4382c8fbd1683fa072aea0`）
 - 核對時 Issue body SHA-256：`cb298d774d4ad2a5decd610100b50ad1cda00dc9c3e93d154b702df4ba17e479`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

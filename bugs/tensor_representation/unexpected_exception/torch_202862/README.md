@@ -77,6 +77,6 @@ tensor rank metadata 改變與 guard 建立不一致；上游也明確指出是 
 - 新路徑：`bugs/tensor_representation/unexpected_exception/torch_202862/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`5fe787592d3051f53bf780ec54f9ee6b008ab1b370da90dbec357c0b1f5d9304`
-- metadata.json SHA-256：`5ce6d015a85ae1dee3a38fc31d2f9126d5a841f98e723be49f7acc19fb7f0d3f`
+- metadata.json SHA-256：`850a6ef9f7a8d8ef33ae7ede570bd792d092ddd9aff02409d1e9ec7ac4199378`（2026-12-28 升級為 Schema v2；v1 為 `5ce6d015a85ae1dee3a38fc31d2f9126d5a841f98e723be49f7acc19fb7f0d3f`）
 - 核對時 Issue body SHA-256：`277a2d198d743b67293f5260a3cda82a1cc739a75257bd32e67a66daddeada10`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

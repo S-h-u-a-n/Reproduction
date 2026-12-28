@@ -78,6 +78,6 @@ off-diagonal gradient 轉置，real gradient 仍零。以下為既有 [metadata.
 - 新路徑：`bugs/tensor_representation/wrong_gradient/torch_204407/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`074586e03f1b760ff51ed7141181877f7b50390009cb4313149dba8ad67a1d21`
-- metadata.json SHA-256：`53a3090829458f8782f7d6b392d53dcf16b4d0ef6b38313eee26c2086a7c7a0c`
+- metadata.json SHA-256：`7b9a1a2383470e4b9898151ae7847f0f1cd50daf3fb1e6c8f390065985ac3c63`（2026-12-28 升級為 Schema v2；v1 為 `53a3090829458f8782f7d6b392d53dcf16b4d0ef6b38313eee26c2086a7c7a0c`）
 - 核對時 Issue body SHA-256：`04207b9d734b5d6cfa193b704393d17daf3c11e8219045d3b254b7c8e23554e6`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

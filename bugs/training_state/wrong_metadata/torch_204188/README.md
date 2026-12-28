@@ -77,6 +77,6 @@ enable_plan_caching=True，兩次 save 只有 dtype 由 bf16 變 fp16。
 - 新路徑：`bugs/training_state/wrong_metadata/torch_204188/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`456fbd72d8fab06172e9cd97cebd27ffc950a7a204be0f4b10679747767e8196`
-- metadata.json SHA-256：`02d058ba0d665e2dc4a009a36e3dc533af9759e3fe2855d74350a62c4731f73b`
+- metadata.json SHA-256：`7b1990e1877ee3339c5319847975f8a95ab40d8018228a8413b29ee57078e008`（2026-12-28 升級為 Schema v2；v1 為 `02d058ba0d665e2dc4a009a36e3dc533af9759e3fe2855d74350a62c4731f73b`）
 - 核對時 Issue body SHA-256：`a7910491b97719bde94039faf295fd546bf5111154219b15a0527499f8eeb457`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

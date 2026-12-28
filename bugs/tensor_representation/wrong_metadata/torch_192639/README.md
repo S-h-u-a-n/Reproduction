@@ -7,7 +7,7 @@
 ## 分類與主要 API
 
 - Primary Cause：`tensor_representation`
-- Secondary Cause：`training_state`
+- Secondary Cause：`無`
 - Primary Observation：`wrong_metadata`
 - Secondary Observations：`無`
 - Classification Confidence：`high`（只指分類）
@@ -75,6 +75,6 @@ Issue 指出 wrapper 的 _fw_grad 讀取沒有轉向底層 dual tensor；主要�
 - 新路徑：`bugs/tensor_representation/wrong_metadata/torch_192639/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`0f44d55352f3ed03d71788fc786b56c4def3c359b98e662b404ccd2cc333f240`
-- metadata.json SHA-256：`95f5b00ad0ec44cc156d5511e3ad248cc68f6eb7cd4b3d4337b1f478908386c4`
+- metadata.json SHA-256：`32f609932621faa032264c46a563d381f18e146468231c85644b35e2b8fa4ff3`（2026-12-28 升級為 Schema v2；v1 為 `95f5b00ad0ec44cc156d5511e3ad248cc68f6eb7cd4b3d4337b1f478908386c4`）
 - 核對時 Issue body SHA-256：`e36a3ed3fa03652959d6bd402af8d8dba97a4e320f29220d0683ac51b210d49b`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

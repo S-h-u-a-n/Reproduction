@@ -76,6 +76,6 @@ max/min 有兩個相同 extrema，incoming gradient 為負。
 - 新路徑：`bugs/training_state/wrong_gradient/torch_201633/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`0c90d64b713ee269796cb2c8ed04ab987ef01e4d25fd4fc421df2c3950ddaa54`
-- metadata.json SHA-256：`1d9acda43d268549633d19dc82be37d9cf197924f9fdaa9d3ee9b3b59e138a59`
+- metadata.json SHA-256：`fb47c586d3e3d8f446077151885f57551c39ab0ca3cef8678144f13f15bcc29d`（2026-12-28 升級為 Schema v2；v1 為 `1d9acda43d268549633d19dc82be37d9cf197924f9fdaa9d3ee9b3b59e138a59`）
 - 核對時 Issue body SHA-256：`9ef80d691d010412c641cfe5586985087fdeb0d43835a44ea9f0cd56a6aa6919`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

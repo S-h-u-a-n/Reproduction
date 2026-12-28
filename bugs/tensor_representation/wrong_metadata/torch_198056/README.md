@@ -77,6 +77,6 @@ Issue 包含多種 dtype/shape 症狀；本地只測 int8 cumsum。
 - 新路徑：`bugs/tensor_representation/wrong_metadata/torch_198056/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`87d8cb06e2453e83098b6aea670da9959d758e97ce8bc7c6d0fac91ca617c3f6`
-- metadata.json SHA-256：`db33b81746071da7482203e5b64b0e200a4accf5c5a2d65456dabe9765cdc04d`
+- metadata.json SHA-256：`91f78f37de5424dd9587daa501527537f6f9b49f9e3e814aecb1fdcbda5c3001`（2026-12-28 升級為 Schema v2；v1 為 `db33b81746071da7482203e5b64b0e200a4accf5c5a2d65456dabe9765cdc04d`）
 - 核對時 Issue body SHA-256：`d409208f65c0c025d65d261820623dd5f892d853bc8a000953bbfcee6fd0635d`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

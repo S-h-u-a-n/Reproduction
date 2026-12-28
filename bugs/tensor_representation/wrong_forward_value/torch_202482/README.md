@@ -77,6 +77,6 @@ Inductor 讓 producer 直接寫入 cat buffer，形成不應有的 alias。
 - 新路徑：`bugs/tensor_representation/wrong_forward_value/torch_202482/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`15b9bd23d18ca994dfad6eb6eb4a155adb96b3474f28678fa756cb3a2ccf25cf`
-- metadata.json SHA-256：`d32a634f44d926c89fd739b4fd9a0d8d9e6ba8832cb9e30671b0b597402b02a7`
+- metadata.json SHA-256：`a6fd4fbea45fff36bf3d7749a4aeac684384cc4169ce1d41f5606e33e9e54dd1`（2026-12-28 升級為 Schema v2；v1 為 `d32a634f44d926c89fd739b4fd9a0d8d9e6ba8832cb9e30671b0b597402b02a7`）
 - 核對時 Issue body SHA-256：`2c823f698adadc10e9cf73f034a57d7fbc228b6f47c6ea25a815170421b1190e`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

@@ -77,6 +77,6 @@ Issue 的 134 operators／418 pairs 不屬本地驗證範圍；本地僅 int64 s
 - 新路徑：`bugs/tensor_representation/missing_exception/torch_198155/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`cc7f7a7d9930c97675f9e4152f7bb1dfd6e1690c9da3f375bc00a8ced180e05c`
-- metadata.json SHA-256：`b3fc33bfbfd8e28f018771a22a14dd7b3740478a2dea6e6446e338761b9cbc89`
+- metadata.json SHA-256：`0d0d0446f31f208ead539178e74b7eea71e726f125796d4d2e62913447eb78c6`（2026-12-28 升級為 Schema v2；v1 為 `b3fc33bfbfd8e28f018771a22a14dd7b3740478a2dea6e6446e338761b9cbc89`）
 - 核對時 Issue body SHA-256：`82a2be13df446e6c8b807eb35854a9241db26a7551fcba2fe6b575193bed83c3`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。
