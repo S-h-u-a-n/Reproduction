@@ -6,9 +6,11 @@
     "torch.autograd.forward_ad.unpack_dual",
     "torch._subclasses.functional_tensor.dispatch_functionalize"
   ],
-  "primary_category": "autograd",
+  "primary_category": "tensor_metadata",
   "tags": [
-    "tensor_metadata"
+    "autograd",
+    "forward_ad",
+    "tensor_subclass"
   ],
   "bug_type": "wrong_metadata",
   "expected_behavior": "A dual tensor must expose its forward-mode tangent through a functionalization wrapper.",
