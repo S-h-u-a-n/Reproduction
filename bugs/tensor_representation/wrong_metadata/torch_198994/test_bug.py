@@ -15,5 +15,5 @@ def test_known_bug_signature():
     eager=f(x,y)
     assert eager.dtype==torch.float32
     compiled=torch.compile(f,backend='inductor',fullgraph=True)(x,y)
-    assert compiled.shape==eager.shape
+    torch.testing.assert_close(compiled, eager, check_dtype=False)
     assert compiled.dtype==torch.float64, 'Known issue: compiled mixed-dtype loss has wrong output dtype'
