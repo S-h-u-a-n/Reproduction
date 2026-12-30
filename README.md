@@ -6,15 +6,29 @@
 
 ## 快速開始
 
-需要 Linux x86-64、Python 3.14.10、PyTorch 2.15.0+cpu、pytest 9.0.1，以及 C++ 編譯器（部分案例會用到）。套件要裝在專案的 `.venv` 裡。
+先安裝並啟動 [Docker](https://www.docker.com/products/docker-desktop/)，然後在專案根目錄執行：
 
 ```bash
-./run.sh               # 跑全部案例
-./run.sh one 192639    # 只跑一個案例
-./run.sh verify        # 只檢查 metadata 格式，不跑測試
+./run.sh 197448    # 跑一個案例
+./run.sh           # 跑全部案例
+./run.sh verify    # 只檢查 metadata 格式，不跑測試
 ```
 
-有些 issue 拆成兩個案例，執行時要加上編號，例如 `./run.sh one 205682_1`。
+第一次執行會自動建立測試環境，需要幾分鐘；之後會直接沿用。
+
+有些 issue 拆成兩個案例：`./run.sh 205682` 會兩個都跑，`./run.sh 205682_1` 只跑第一個。
+
+### 不使用 Docker
+
+如果專案裡有 `.venv`，`run.sh` 會優先使用它。環境需要 Linux x86-64、Python 3.14.10、PyTorch 2.15.0+cpu、pytest 9.0.1、NumPy 和 C++ 編譯器。
+
+### 更換環境版本
+
+修改 `Dockerfile` 後，要刪掉舊環境才會重新建立：
+
+```bash
+docker image rm mirage215
+```
 
 ## 案例放在哪裡
 
@@ -68,7 +82,7 @@ bugs/<原因>/<症狀>/torch_<issue 編號>/
 每個案例要在**全新的程序**裡跑十次，每次都要看到 `1 passed`。跳過（skip）或逾時都不算成功。
 
 ```bash
-for i in {1..10}; do ./run.sh one 192639 || break; done
+for i in {1..10}; do ./run.sh 192639 || break; done
 ```
 
 目前所有案例的次數都已歸零，等待重新執行和人工審核。
@@ -76,6 +90,7 @@ for i in {1..10}; do ./run.sh one 192639 || break; done
 ## 修改前請注意
 
 - 請用 `run.sh` 執行。改變測試的路徑或載入方式，可能會影響結果。
+- 不同 CPU 支援的指令集不同，少數案例的結果可能因此有差異。
 - `200925`、`201970`、`204188` 要照原本的順序執行每一步，不能只留最後一步。
 - `204407` 必須保留 `conj().imag` 產生的特殊 view，換成一般 tensor 就不是同一個測試。
 - `199350` 會檢查 PyTorch 的內部細節，換版本可能失效。
