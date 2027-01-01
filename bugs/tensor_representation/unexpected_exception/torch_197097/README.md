@@ -77,6 +77,6 @@ shape=(0,5)、ord=inf、dim=-1。
 - 新路徑：`bugs/tensor_representation/unexpected_exception/torch_197097/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`8fc75c73d71b157ff6a1733c603582a31d4ab52aaa0831a5b67b1658420f4c29`
-- metadata.json SHA-256：`4df253fda11684d1a9d1dd83aed189de7d198fdf78ee9adc25cae98d2ca6f736`（2026-12-28 升級為 Schema v2；v1 為 `01d5336fb35467ae391f25cb1ef1256d29326dc43f3b5177261acd49b694204a`）
+- metadata.json SHA-256：`0321978c800553d95439eebf3e131de2144db769e862f9f51b4aee978adac40c`（2026-12-28 升級為 Schema v2；v1 為 `01d5336fb35467ae391f25cb1ef1256d29326dc43f3b5177261acd49b694204a`）
 - 核對時 Issue body SHA-256：`d9bd63c9dd885d25ce52e438f54db2a38d921d54310eca180845c88eb99a1f65`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

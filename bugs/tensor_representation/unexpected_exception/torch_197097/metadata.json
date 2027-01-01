@@ -7,7 +7,9 @@
     "torch.compile"
   ],
   "primary_category": "compilation",
-  "tags": [],
+  "tags": [
+    "fake_tensor"
+  ],
   "bug_type": "unexpected_exception",
   "expected_behavior": "vector_norm(ord=inf, dim=-1) on x.shape=(0,5) must return an empty (0,) result because the reduced dimension is non-empty.",
   "bug_signature": "Compiling a negative dimension reduction raises a false empty-dimension inf-norm error.",

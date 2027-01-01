@@ -8,7 +8,8 @@
   ],
   "primary_category": "tensor_metadata",
   "tags": [
-    "compilation"
+    "fake_tensor",
+    "quantization"
   ],
   "bug_type": "wrong_metadata",
   "expected_behavior": "The fake-tensor observer state shapes must match the real per-channel observer updates.",

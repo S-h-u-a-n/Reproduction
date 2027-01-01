@@ -9,7 +9,8 @@
   ],
   "primary_category": "compilation",
   "tags": [
-    "autograd"
+    "autograd",
+    "fake_tensor"
   ],
   "bug_type": "unexpected_exception",
   "expected_behavior": "Compiled Autograd should successfully differentiate bilinear interpolation or provide a supported fallback.",

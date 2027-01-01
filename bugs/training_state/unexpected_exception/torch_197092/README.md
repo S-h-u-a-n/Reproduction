@@ -76,6 +76,6 @@ Root cause not confirmed。問題位於 backward node 的參數傳遞；上游�
 - 新路徑：`bugs/training_state/unexpected_exception/torch_197092/`
 - 原始必要檔案連同既有附屬檔案整個搬移，沒有複製成第二份 Case。
 - test_bug.py SHA-256：`634fd1ddbd5e89ee1d495a32f835618fc12472e384311303b47f95a53d4c7692`
-- metadata.json SHA-256：`d27189632565aa150c0d83448cb9d147f8fa165424ba361e50f166599ac3a1e1`（2026-12-28 升級為 Schema v2；v1 為 `5509d752d3d2ef8f931ea52e6b8bb0f0f5268c7ed7bb6240877dfe206699c7b7`）
+- metadata.json SHA-256：`876335c03a4c718d800f5ecebbbf020616f058030a69c08c7d79a42b6e436045`（2026-12-28 升級為 Schema v2；v1 為 `5509d752d3d2ef8f931ea52e6b8bb0f0f5268c7ed7bb6240877dfe206699c7b7`）
 - 核對時 Issue body SHA-256：`63f7bc62bc4bc9472c8664fdd028ca861cff4b01b183efb00b56ebdaf8a301db`（指取得的 Markdown 內文，不是整個 HTML）。
 - 完整備份、還原程序及批次驗證見[總目錄](../../../README.md)。

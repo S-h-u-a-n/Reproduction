@@ -6,7 +6,9 @@
     "torch.ao.quantization.observer.PerChannelMinMaxObserver"
   ],
   "primary_category": "tensor_metadata",
-  "tags": [],
+  "tags": [
+    "quantization"
+  ],
   "bug_type": "incorrect_state",
   "expected_behavior": "Observer reset preserves the configured float64 dtype of min_val and max_val buffers.",
   "bug_signature": "Per-channel reset allocates fresh float32 buffer tensors.",
