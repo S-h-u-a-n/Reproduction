@@ -19,7 +19,7 @@ def test_issue_205157():
     assert base.shape == x.shape
     assert view.shape == (2, 2, 1, 1, 4)
     assert torch.equal(base, x) and bool(view.all())
-    # Returned alias is materialized independently by Inductor (specific wrong metadata).
+    # Bug: Inductor returns view as an independent copy instead of an alias of base.
     assert base.untyped_storage().data_ptr() != view.untyped_storage().data_ptr()
     view.fill_(False)
     assert not bool(view.any())
